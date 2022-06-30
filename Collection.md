@@ -1,7 +1,7 @@
 # Collection
 
 ``` swift
-public class Collection
+public class Collection 
 ```
 
 ## Initializers
@@ -9,7 +9,11 @@ public class Collection
 ### `init(name:identifier:cubeInfos:)`
 
 ``` swift
-public init(name: String, identifier: String, cubeInfos: [FilterColorCubeInfo] = [])
+public init(
+        name: String,
+        identifier: String,
+        cubeInfos: [FilterColorCubeInfo] = []
+    ) 
 ```
 
 ## Properties
@@ -17,25 +21,25 @@ public init(name: String, identifier: String, cubeInfos: [FilterColorCubeInfo] =
 ### `name`
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `identifier`
 
 ``` swift
-let identifier: String
+public let identifier: String
 ```
 
 ### `cubeInfos`
 
 ``` swift
-var cubeInfos: [FilterColorCubeInfo]
+public var cubeInfos:[FilterColorCubeInfo]
 ```
 
 ### `cubePreviews`
 
 ``` swift
-var cubePreviews: [PreviewFilterColorCube] = []
+public var cubePreviews:[PreviewFilterColorCube] = []
 ```
 
 ## Methods
@@ -43,7 +47,7 @@ var cubePreviews: [PreviewFilterColorCube] = []
 ### `setImage(image:)`
 
 ``` swift
-public func setImage(image: CIImage?)
+public func setImage(image:CIImage?)
 ```
 
 ### `reset()`

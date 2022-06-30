@@ -1,7 +1,7 @@
 # FilterColorCubeInfo
 
 ``` swift
-public struct FilterColorCubeInfo: Equatable
+public struct FilterColorCubeInfo : Equatable 
 ```
 
 ## Inheritance
@@ -13,7 +13,11 @@ public struct FilterColorCubeInfo: Equatable
 ### `init(name:identifier:lutImage:)`
 
 ``` swift
-public init(name: String, identifier: String, lutImage: String)
+public init(
+        name: String,
+        identifier: String,
+        lutImage: String
+    ) 
 ```
 
 ## Properties
@@ -21,17 +25,17 @@ public init(name: String, identifier: String, lutImage: String)
 ### `name`
 
 ``` swift
-let name: String
+public let name: String
 ```
 
 ### `identifier`
 
 ``` swift
-let identifier: String
+public let identifier: String
 ```
 
 ### `lutImage`
 
 ``` swift
-let lutImage: String
+public let lutImage:String
 ```

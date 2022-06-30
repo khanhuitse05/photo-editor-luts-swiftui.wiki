@@ -17,3 +17,9 @@ case lut
 ``` swift
 case filter
 ```
+
+### `recipe`
+
+``` swift
+case recipe
+```

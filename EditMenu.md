@@ -1,7 +1,7 @@
 # EditMenu
 
 ``` swift
-public enum EditMenu
+public enum EditMenu 
 ```
 
 ## Enumeration Cases
@@ -10,18 +10,6 @@ public enum EditMenu
 
 ``` swift
 case none
-```
-
-### `adjustment`
-
-``` swift
-case adjustment
-```
-
-### `mask`
-
-``` swift
-case mask
 ```
 
 ### `exposure`
